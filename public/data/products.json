@@ -1,0 +1,27 @@
+[
+  {
+    "name": "good jeans",
+    "price": 49.99,
+    "id":1
+  },
+  {
+    "name": "cool t-shirt",
+    "price": 19.99,
+    "id":2
+  },
+  {
+    "name": "stylish jacket",
+    "price": 89.99,
+    "id":3
+  },
+  {
+    "name": "comfortable sneakers",
+    "price": 59.99,
+    "id":4
+  },
+  {
+    "name": "classic watch",
+    "price": 199.99,
+    "id":5
+  }
+]

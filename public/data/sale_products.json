@@ -1,0 +1,12 @@
+[
+  {
+    "name": "discounted jeans",
+    "price": 39.99,
+    "id":6
+  },
+  {
+    "name": "sale t-shirt",
+    "price": 14.99,
+    "id":7
+  }
+]
